@@ -1,0 +1,23 @@
+[
+    {
+        "date": "2026-05-18",
+        "type": "income",
+        "amount": 1000.0,
+        "category": "Salary",
+        "description": "Monthly salary"
+    },
+    {
+        "date": "2026-05-18",
+        "type": "expense",
+        "amount": 50.0,
+        "category": "Food",
+        "description": "Groceries"
+    },
+    {
+        "date": "2026-05-18",
+        "type": "income",
+        "amount": 1500.0,
+        "category": "Salary",
+        "description": "500"
+    }
+]

@@ -1,0 +1,31 @@
+{
+    "balance_summary": {
+        "total_income": 1000.0,
+        "total_expenses": 50.0,
+        "balance": 950.0
+    },
+    "category_statistics": {
+        "income": {
+            "Salary": 1000.0
+        },
+        "expense": {
+            "Food": 50.0
+        }
+    },
+    "transactions": [
+        {
+            "date": "2026-05-18",
+            "type": "income",
+            "amount": 1000.0,
+            "category": "Salary",
+            "description": "Monthly salary"
+        },
+        {
+            "date": "2026-05-18",
+            "type": "expense",
+            "amount": 50.0,
+            "category": "Food",
+            "description": "Groceries"
+        }
+    ]
+}
